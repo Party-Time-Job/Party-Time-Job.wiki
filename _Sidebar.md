@@ -8,7 +8,7 @@
 * ## 개발 문서
    * #### 🔡 [코드 컨벤션](https://github.com/Party-Time-Job/Party-Time-Job/wiki/코드-컨벤션)
    * #### 🕸 [Git 전략](https://github.com/Party-Time-Job/Party-Time-Job/wiki/Git-전략)
-   * #### 🛠️ [규칙](https://github.com/Party-Time-Job/Party-Time-Job/wiki/규칙)
+   * #### 🛠️ [문제 및 해결](https://github.com/Party-Time-Job/Party-Time-Job/wiki/문제-및-해결)
 
 * ## 팀 문서
    * #### 🏰 [팀 규칙](https://github.com/Party-Time-Job/Party-Time-Job/wiki/팀-규칙)
