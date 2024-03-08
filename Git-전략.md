@@ -1,5 +1,6 @@
 ## Git Branch 전략
 - 기본적으로 remote repositories에서 rocal repositories로 clone하여 작업합니다.
+
 | 브랜치 | 역할 | 규칙 |
 | -- | -- | -- |
 | main | 배포 | 사용자들에게 배포하는 버전을 관리한다.<br> develop 브랜치에서 `merge`한다. 
