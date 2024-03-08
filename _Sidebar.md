@@ -10,10 +10,6 @@
    * #### 🕸 [Git 전략](https://github.com/Party-Time-Job/Party-Time-Job/wiki/Git-전략)
    * #### 🛠️ [규칙](https://github.com/Party-Time-Job/Party-Time-Job/wiki/규칙)
 
-* ## 팀 문서
-   * #### 🏰 [팀 규칙](https://github.com/Party-Time-Job/Party-Time-Job/wiki/팀-규칙)
-   * #### 💌 [협업 소감](https://github.com/Party-Time-Job/Party-Time-Job/wiki/협업-소감)
-
 
 
 
