@@ -1,4 +1,4 @@
-## Git Branch 전략
+## GitHub Flow 전략
 - 기본적으로 remote repositories에서 rocal repositories로 clone하여 작업합니다.
 
 | 브랜치 | 역할 | 규칙 |
