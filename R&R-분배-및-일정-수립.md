@@ -1,4 +1,7 @@
 ## 🔈 R&R 분배
+### 작업 일정 디테일
+- https://github.com/orgs/Party-Time-Job/projects/1/views/4
+
 ### 이치현
 - 로그인/회원가입 페이지
 - 랜딩 페이지
