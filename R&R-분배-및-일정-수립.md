@@ -19,6 +19,8 @@
 ## 🔈 플로우 차트 및 일정 수립
 ### 작업 일정 디테일
 - https://github.com/orgs/Party-Time-Job/projects/1/views/4
+<img width="800" src="https://github.com/Party-Time-Job/Party-Time-Job/assets/150772344/52b7b509-8e69-45ca-8cc4-b07e58d1e78b">
+
 
 ### 이치현
 <img width="800" src="https://github.com/Party-Time-Job/Party-Time-Job/assets/150772344/243a170a-9df6-438a-8631-60d89cf6b16d">
