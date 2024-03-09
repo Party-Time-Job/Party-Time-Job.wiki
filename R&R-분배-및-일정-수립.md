@@ -3,6 +3,8 @@
 
 ## 🔈 R&R 분배
 ### 이치현
+<img width="800" src="https://github.com/Party-Time-Job/Party-Time-Job/assets/150772344/243a170a-9df6-438a-8631-60d89cf6b16d">
+
 - 로그인/회원가입 페이지
 - 랜딩 페이지
 - 깃허브 세팅
