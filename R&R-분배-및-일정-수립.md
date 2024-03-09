@@ -1,7 +1,4 @@
 ## 🔈 R&R 분배
-### 작업 일정 디테일
-- https://github.com/orgs/Party-Time-Job/projects/1/views/4
-
 ### 이치현
 - 로그인/회원가입 페이지
 - 랜딩 페이지
@@ -20,6 +17,9 @@
 - 디자인 변경 및 구성
 
 ## 🔈 플로우 차트 및 일정 수립
+### 작업 일정 디테일
+- https://github.com/orgs/Party-Time-Job/projects/1/views/4
+
 ### 이치현
 <img width="800" src="https://github.com/Party-Time-Job/Party-Time-Job/assets/150772344/243a170a-9df6-438a-8631-60d89cf6b16d">
 
