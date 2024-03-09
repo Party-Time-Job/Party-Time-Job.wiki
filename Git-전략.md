@@ -1,4 +1,6 @@
 ## GitHub Flow 전략
+<img width="999" alt="image" src="https://github.com/Party-Time-Job/Party-Time-Job/assets/150772344/22b94d59-6938-4643-a92c-94004f3e4cdd">
+
 - 기본적으로 remote repositories에서 rocal repositories로 clone하여 작업합니다.
 
 | 브랜치 | 역할 | 규칙 |
