@@ -55,8 +55,20 @@
 
 > 맞춤 공고 주소를 기준으로 적용(03/16 토)
 
+### 이윤성
+<img width="800" src="https://github.com/Party-Time-Job/Party-Time-Job/assets/150772344/d5834eeb-40f8-4c17-8fd2-c280bf69aec1">
+
+- 가게 정보 상세 페이지 (03/11 월)
+> ui & 인증 인가 기능
+
+- 가게 등록 페이지 (03/13 수)
+> 편집기능 구현
+
+- 공고 등록 페이지 (03/16 토)
+> 편집기능 구현
+
 ### 이재명
-<img width="542" alt="image" src="https://github.com/Party-Time-Job/Party-Time-Job/assets/150772344/dd0ecc11-3715-4b49-89cb-e1e2e39dc8de">
+<img width="800" src="https://github.com/Party-Time-Job/Party-Time-Job/assets/150772344/dd0ecc11-3715-4b49-89cb-e1e2e39dc8de">
 
 - 알림 모달 컴포넌트 (03/11 월)
 - 내 페이지 등록 (03/14 목)
