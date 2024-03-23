@@ -6,9 +6,8 @@
 - 헤더, 푸터 구현
 - UI 리팩토링
 
-### 이시열
+### 이시열 (공고 리스트/상세 페이지)
 - https://github.com/orgs/Party-Time-Job/projects/1/views/1?filterQuery=assignee%3Asiyeol97
-- 공고 리스트/상세 페이지
 - 디자인 변경 및 구성
 
 ### 이윤성 (사장 페이지)
