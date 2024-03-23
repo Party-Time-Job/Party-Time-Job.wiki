@@ -9,6 +9,7 @@
 
 ### 이윤성 (사장 페이지)
 - https://github.com/orgs/Party-Time-Job/projects/1/views/1?filterQuery=assignee%3Ayunsunglee2
+- 프로젝트 기초 세팅
 
 ### 이재명 (일반회원 페이지)
 - 프로필 등록하기/편집하기 버튼 클릭 시 프로필 등록 창 열기 기능
