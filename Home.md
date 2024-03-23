@@ -1,4 +1,4 @@
-<img width="600px" src="public/logo.png" width="800px" />
+<img width="600px" src="https://github.com/Party-Time-Job/Party-Time-Job/assets/150772344/b5903366-348c-46d9-8c35-e9bdc115ece0" width="800px" />
 
 
 
