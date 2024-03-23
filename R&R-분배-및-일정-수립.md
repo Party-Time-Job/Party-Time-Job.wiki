@@ -1,7 +1,6 @@
 ## 🔈 R&R 분배
-### 이치현
-- 로그인/회원가입 페이지
-- 랜딩 페이지
+### 이치현 (로그인/회원가입 페이지, 랜딩 페이지)
+- https://github.com/orgs/Party-Time-Job/projects/1/views/1?filterQuery=assignee%3ADanteSnow
 - 깃허브 세팅
 
 ### 이시열
