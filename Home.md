@@ -15,4 +15,4 @@
 
 ## 배포 주소
 
-### <a href="https://www.naver.com/" target="_blank" rel="noopener noreferrer">Party-Time-Job</a>
+### <a href="https://www.naver.com/](https://party-time-job-deploy.vercel.app/" target="_blank" rel="noopener noreferrer">Party-Time-Job</a>
