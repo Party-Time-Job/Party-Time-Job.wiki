@@ -2,6 +2,8 @@
 ### 이치현 (로그인/회원가입 페이지, 랜딩 페이지)
 - https://github.com/orgs/Party-Time-Job/projects/1/views/1?filterQuery=assignee%3ADanteSnow
 - 깃허브 세팅
+- 사장페이지 공고 상세 페이지
+- UI 리팩토링
 
 ### 이시열
 - 공고 리스트/상세 페이지
