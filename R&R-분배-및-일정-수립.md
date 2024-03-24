@@ -8,6 +8,11 @@
 
 ### 이시열 (공고 리스트/상세 페이지)
 - https://github.com/orgs/Party-Time-Job/projects/1/views/1?filterQuery=assignee%3Asiyeol97
+- 주소 맞춤 추천 공고 기능
+- 마감 공고, 지난 공고 표시 기능
+- 공고 정렬, 필터링 기능
+- 공고 검색, 최근 본 공고 기능
+- 공고 신청/취소 기능
 - 디자인 변경 및 구성
 
 ### 이윤성 (사장 페이지)
@@ -44,7 +49,7 @@
 
 - post component 제작
 - 공고 리스트 페이지
-> 맞춤 공고, 전체 공고 ui
+> 맞춤 공고, 전체 공고 UI
 
 > 공고 post 클릭 -> 상세 페이지 (03/11 월)
 
