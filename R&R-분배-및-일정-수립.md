@@ -1,13 +1,13 @@
 ## 🔈 R&R 분배
 ### 이치현 (로그인/회원가입 페이지, 랜딩 페이지)
-- https://github.com/orgs/Party-Time-Job/projects/1/views/1?filterQuery=assignee%3ADanteSnow
+- [맡은 기능과 일정 관리](https://github.com/orgs/Party-Time-Job/projects/1/views/1?filterQuery=assignee%3ADanteSnow)
 - 깃허브 세팅
 - 사장페이지 공고 상세 페이지 구현
 - 헤더, 푸터 구현
 - UI 리팩토링
 
 ### 이시열 (공고 리스트/상세 페이지)
-- https://github.com/orgs/Party-Time-Job/projects/1/views/1?filterQuery=assignee%3Asiyeol97
+- [맡은 기능과 일정 관리](https://github.com/orgs/Party-Time-Job/projects/1/views/1?filterQuery=assignee%3Asiyeol97)
 - 주소 맞춤 추천 공고 기능
 - 마감 공고, 지난 공고 표시 기능
 - 공고 정렬, 필터링 기능
@@ -16,11 +16,11 @@
 - 디자인 변경 및 구성
 
 ### 이윤성 (사장 페이지)
-- https://github.com/orgs/Party-Time-Job/projects/1/views/1?filterQuery=assignee%3Ayunsunglee2
+- [맡은 기능과 일정 관리](https://github.com/orgs/Party-Time-Job/projects/1/views/1?filterQuery=assignee%3Ayunsunglee2)
 - 프로젝트 기초 세팅
 
 ### 이재명 (일반회원 페이지)
-- https://github.com/orgs/Party-Time-Job/projects/1/views/1?filterQuery=assignee%3A%22Crack-Egg%22
+- [맡은 기능과 일정 관리](https://github.com/orgs/Party-Time-Job/projects/1/views/1?filterQuery=assignee%3A%22Crack-Egg%22)
 - 프로필 등록하기/편집하기 버튼 클릭 시 프로필 등록 창 열기 기능
 - 이름, 연락처, 선호 지역, 소개를 작성하고 입력할 수 있는 기능
 - 신청한 공고 데이터를 가져와 테이블에 보여주며, searchParams를 통해 page를 url에 반영하는 기능
@@ -32,7 +32,7 @@
 
 ## 🔈 플로우 차트 및 일정 수립
 ### 작업 일정 디테일
-- https://github.com/orgs/Party-Time-Job/projects/1/views/4
+- [작업 일정](https://github.com/orgs/Party-Time-Job/projects/1/views/4)
 <img width="800" src="https://github.com/Party-Time-Job/Party-Time-Job/assets/150772344/52b7b509-8e69-45ca-8cc4-b07e58d1e78b">
 
 
